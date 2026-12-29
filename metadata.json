@@ -1,0 +1,6 @@
+{
+  "name": "GiftClaimer Hub",
+  "description": "Multi-session WebView command deck for managing profiles, pasting and organizing gift codes, TG monitor configs, and cache controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
